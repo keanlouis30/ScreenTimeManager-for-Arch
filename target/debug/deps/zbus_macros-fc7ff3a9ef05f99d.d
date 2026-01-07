@@ -1,0 +1,10 @@
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/zbus_macros-fc7ff3a9ef05f99d.d: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/error.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/iface.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/proxy.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/utils.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/../README.md
+
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/libzbus_macros-fc7ff3a9ef05f99d.so: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/error.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/iface.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/proxy.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/utils.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/../README.md
+
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/lib.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/error.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/iface.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/proxy.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/utils.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus_macros-5.12.0/src/../README.md:

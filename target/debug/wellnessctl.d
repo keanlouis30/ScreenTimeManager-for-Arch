@@ -1,0 +1,1 @@
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/wellnessctl: /home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/crates/cli/src/main.rs /home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/crates/core/src/lib.rs

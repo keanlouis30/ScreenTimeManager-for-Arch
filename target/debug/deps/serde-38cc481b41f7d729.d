@@ -1,0 +1,14 @@
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/serde-38cc481b41f7d729.d: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/build/serde-0c79bc1bb5bf9eba/out/private.rs
+
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/libserde-38cc481b41f7d729.rlib: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/build/serde-0c79bc1bb5bf9eba/out/private.rs
+
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/libserde-38cc481b41f7d729.rmeta: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/build/serde-0c79bc1bb5bf9eba/out/private.rs
+
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/build/serde-0c79bc1bb5bf9eba/out/private.rs:
+
+# env-dep:OUT_DIR=/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/build/serde-0c79bc1bb5bf9eba/out

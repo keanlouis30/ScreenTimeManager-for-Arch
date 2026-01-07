@@ -1,0 +1,10 @@
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/zvariant_derive-60197b3824dc3833.d: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/dict.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/type.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/utils.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/value.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/../README.md
+
+/home/keyanluwi/Documents/GitHub/OSDScreenTimeManager/target/debug/deps/libzvariant_derive-60197b3824dc3833.so: /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/lib.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/dict.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/type.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/utils.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/value.rs /home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/../README.md
+
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/lib.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/dict.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/type.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/utils.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/value.rs:
+/home/keyanluwi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_derive-5.8.0/src/../README.md:

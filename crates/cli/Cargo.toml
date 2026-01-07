@@ -1,0 +1,12 @@
+[package]
+name = "wellnessctl"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+notify-rust = "4"
+uuid = { version = "1", features = ["v4"] }
+wellness-core = { path = "../core" }
